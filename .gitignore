@@ -1,0 +1,29 @@
+# Local Python environments
+.conda/
+.venv/
+venv/
+
+# Model weights and local model copies
+models/
+model/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.gguf
+
+# Runtime caches, logs, and server state
+__pycache__/
+*.py[cod]
+.cache/
+.cache-*/
+logs/
+sglang_storage/
+*.log
+*.pid
+
+# Local credentials and configuration
+.env
+.env.*
+!.env.example
+*.token
