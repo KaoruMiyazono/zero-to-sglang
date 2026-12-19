@@ -10,6 +10,7 @@ Zero to SGLang 学习笔记与实践记录
 | --- | --- | --- | --- |
 | Task1 | [部署第一个 SGLang 服务](Task1/README.md) | [Python 对话客户端](Task1/code/chat.py) | 已完成健康检查和对话验证 |
 | Task2 | [推理入门](Task2/README.md) | - | 已完成原理笔记与测试题整理 |
+| Task3 | [GPU 入门](Task3/README.md) | - | 已完成 GPU 架构学习报告与核心问题整理 |
 
 ## 运行对话示例
 
